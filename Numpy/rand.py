@@ -1,0 +1,16 @@
+import numpy as np # type: ignore
+rng=np.random.default_rng()
+print(rng.integers(1,7))
+print(rng.integers(low=1,high=71,size=(3,2)))
+np.random.seed(seed=1)
+print(np.random.uniform(low=-1,high=1,size=3))
+
+array=np.array([1,2,3,4,5])
+rng.shuffle(array)
+print(array)
+print()
+fruits=np.array(["orange","banana","coconut","pineapple"])
+fruit=rng.choice(fruits)
+print(fruit)
+fruit=rng.choice(fruits,size=(3,3))
+print(fruit)

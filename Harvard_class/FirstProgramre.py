@@ -1,0 +1,5 @@
+print("Hello World ")
+print("Hi")
+print("life is twisted","but how","23")
+print(555)
+print(10+50)

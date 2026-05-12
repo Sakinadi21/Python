@@ -1,0 +1,12 @@
+import turtle
+amul= turtle.Turtle()
+amul.shape("turtle")
+# help(turtle.shape)
+amul.color("blue")
+amul.forward(100)
+amul.color("red")
+amul.forward(100)
+amul.color("blue","green")
+amul.backward(300)
+turtle.colormode(255)
+amul.color(100,150,200)

@@ -1,0 +1,5 @@
+print("Mashu")
+print("Honey")
+print("Sakiba","Belal")
+print(23)
+print(35+28)
